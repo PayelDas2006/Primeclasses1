@@ -18,7 +18,7 @@ b=BankAccount(101,"Payel",45000)
 b.deposit(10000)
 b.withdraw(7000)
 b.check_balance()
-2>
+# 2>
 class Student:
     def __init__(self,name, roll_no,marks):
         self.__name=name
@@ -59,7 +59,7 @@ s3=Person("Payel",20,"Kolkata")
 s1.display()
 s2.display()
 s3.display()
-3>
+# 3>
 class Player:
     player_count=0
     def __init__(self,name,level):
