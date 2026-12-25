@@ -1,0 +1,5 @@
+import requests
+URL="https://stephen-king-api.onrender.com/api/books"
+res=requests.get(URL)
+data=res.json()
+print(res)
